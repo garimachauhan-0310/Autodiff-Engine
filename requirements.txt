@@ -1,0 +1,6 @@
+numpy
+matplotlib
+scikit-learn
+torch      # used only to verify the engine's gradients
+graphviz   # also needs the Graphviz program: https://graphviz.org/download/
+jupyter
